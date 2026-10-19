@@ -22,7 +22,6 @@ tags:
 ![img](/img/post-20170925-1.jpg)
 
 <br>But maybe you don't like this...
-![img](/img/post-20170925-2.jpg)
 
 
 ## "How much do you love me?" 
